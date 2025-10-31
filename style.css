@@ -1,0 +1,117 @@
+/* ===== ESTILOS GENERALES ===== */
+:root {
+    --color-fondo: #ffffff;
+    --color-texto: #222;
+    --color-principal: #193455;
+    --color-secundario: #f0f0f0;
+}
+
+/* Modo oscuro */
+body.dark-mode {
+    --color-fondo: #1e1e1e;
+    --color-texto: #f5f5f5;
+    --color-principal: #00aaff;
+    --color-secundario: #333;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    background-color: var(--color-principal);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+#theme-toggle {
+    background: #fff;
+    color: var(--color-principal);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#theme-toggle:hover {
+    background-color: var(--color-secundario);
+}
+
+/* ===== PERFIL ===== */
+main {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.perfil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+}
+
+.foto-perfil {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-principal);
+}
+
+.descripcion ul {
+    list-style: none;
+    padding: 0;
+}
+
+.descripcion a {
+    color: var(--color-principal);
+    text-decoration: none;
+}
+
+/* ===== SECCIONES ===== */
+.experiencia, .formacion {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: var(--color-secundario);
+    border-radius: 10px;
+}
+
+.experiencia h2, .formacion h2 {
+    color: var(--color-principal);
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--color-principal);
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 700px) {
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .foto-perfil {
+        width: 140px;
+        height: 140px;
+    }
+}
